@@ -1,0 +1,81 @@
+AI Healthcare Assistant using Hugging Face & Prompt Engineering
+Student Report
+1. Introduction
+The objective of this project was to develop an AI-powered healthcare assistant using Hugging Face Transformers and Prompt Engineering techniques. The chatbot is designed to answer basic medical queries and practice LLMs. The project focuses on building an interactive chatbot capable of responding to healthcare-related questions and producing structured outputs. Various prompt engineering techniques such as Role Prompting, Few-Shot Prompting, Chain-of-Thought Prompting, and Structured Output Prompting were implemented to improve response quality.
+
+2. Model Selection
+For this project, the “microsoft/phi-2” model available on Hugging Face was selected.
+Reasons for Selecting the Model
+It is an instruction-tuned language model designed for conversational tasks.
+It generates coherent and context-aware responses.
+It is lightweight enough to run efficiently on Google Colab.
+It follows prompts effectively, making it suitable for prompt engineering experiments.
+The chatbot was implemented using the Hugging Face Transformers library with the following components:
+AutoTokenizer
+AutoModelForCausalLM
+Transformers Pipeline
+
+3. Prompt Engineering Techniques Used
+Several prompt engineering techniques were implemented throughout the assignment.
+a) Role Prompting
+The model was assigned the role of an AI Medical Assistant before answering user queries.
+Example:
+"You are an experienced AI Medical Assistant."
+This helped produce more relevant and medically focused responses.
+
+b) Context Prompting
+Additional context was provided to the model so that it understood the objective of the question before generating an answer.
+
+c) Constraint Prompting
+Specific constraints were added, including:
+Do not diagnose diseases.
+Use simple language.
+Recommend consulting a healthcare professional.
+Keep responses concise.
+These constraints reduced misleading outputs.
+
+d) Output Formatting
+Markdown headings and JSON formatting were used to produce structured responses that are easier to read and process.
+
+e) Few-Shot Prompting
+Multiple input-output examples were provided before the actual query. This helped the model understand the expected response format for converting clinical notes into structured summaries.
+
+f) Chain-of-Thought Prompt Design
+A prompt was designed to encourage systematic reasoning internally before generating the final recommendation. The prompt instructed the model not to reveal its internal reasoning while still providing an accurate final response.
+
+g) Structured Output Prompting
+The chatbot was instructed to return responses in JSON format, making the outputs suitable for integration with healthcare software applications.
+
+4. Tasks Implemented
+The following tasks were completed:
+Hugging Face chatbot implementation
+Prompt Engineering
+Few-Shot Prompting
+Chain-of-Thought Prompt Design
+Structured JSON Output
+Model Comparison
+Prompt Optimization
+Multi-role Prompt Template (Bonus Task)
+
+5. Challenges Faced
+During implementation, several challenges were encountered:
+Selecting a lightweight Hugging Face model that could run within Google Colab resource limits.
+Generating consistent medical responses without hallucinations.
+Designing prompts that produced structured and predictable outputs.
+Understanding how different prompting strategies affect model behavior.
+Balancing response quality with inference speed.
+
+6. Improvements After Prompt Refinement
+Initially, the chatbot generated inconsistent and sometimes unstructured responses.
+After refining the prompts, several improvements were observed:
+More consistent answers.
+Better response formatting.
+Reduced hallucinated information.
+Improved adherence to medical context.
+Cleaner JSON outputs.
+Better readability using Markdown formatting.
+More role-specific responses.
+Overall, prompt engineering significantly improved the quality and reliability of the chatbot without changing the underlying language model.
+
+7. Conclusion
+This project demonstrated how Hugging Face Transformers and Prompt Engineering techniques can be combined to build an effective AI healthcare assistant. Instead of relying solely on the language model, carefully designed prompts greatly improved response quality, structure, and consistency. The assignment also highlighted the importance of role prompting, few-shot learning, structured outputs, and prompt optimization in real-world AI applications.
